@@ -14,10 +14,10 @@
 <style>
 :root,:root[data-theme]{color-scheme:light;
   --bg:#ffffff;--side:#f5f6f8;--ink:#16171a;--mute:#5d6170;
-  --rule:#e5e6ea;--acc:#2448c9;--soft:#eef2ff}
+  --rule:#e5e6ea;--acc:#2448c9;--soft:#eef2ff;--navy:#162640;--red:#ba0918}
 :root[data-tema=dark],:root[data-tema=dark][data-theme]{color-scheme:dark;
   --bg:#111214;--side:#17181b;--ink:#e9e9ec;--mute:#9b9ea9;
-  --rule:#27282d;--acc:#93abff;--soft:#1a1f33}
+  --rule:#27282d;--acc:#93abff;--soft:#1a1f33;--navy:#e9e9ec;--red:#ff4d5a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
@@ -51,7 +51,9 @@ main{padding:40px 0 48px}
 h2{font-size:20px;line-height:1.25;margin:0 0 14px}
 aside h2{font-size:15px;color:var(--mute);font-weight:600;margin:0 0 10px}
 aside h2+p{margin-top:0}
-aside h2 a{color:var(--ink)}aside h2 a:hover{color:var(--acc)}
+.alorak{display:inline-block;margin:0 0 10px;font:800 26px/1 Arial,Helvetica,sans-serif;letter-spacing:-.065em;color:var(--navy);text-decoration:none}
+.alorak span{color:var(--red)}
+.alorak:hover{text-decoration:none;opacity:.8}
 .cats{font-size:15px;margin:0}
 .iletisim{margin-top:28px}
 .cizgi{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-size:13px;font-weight:600;color:var(--mute)}
@@ -132,7 +134,7 @@ footer div{max-width:1180px;margin:0 auto;padding:20px 24px}
     <p>Sistem yönetimi ve izleme sistemleri alanında bir geçmişim var. Bilgisayar teknolojileri, matematik, fizik ve felsefe üzerine konuşmayı ve paylaşmayı severim.</p>
     <p>Erken yaşta çocuk gelişimi, matematik ve bilim eğitimi üzerine kafa yoruyorum. Öğrenmeyi oyunla birleştiren, sade ve sezgisel uygulamalar geliştiriyorum.</p>
     <hr>
-    <h2><a href="https://alorak.com" target="_blank" rel="noopener noreferrer">ALORAK</a></h2>
+    <a class="alorak" href="https://alorak.com" target="_blank" rel="noopener noreferrer" aria-label="ALORAK (alorak.com)">ALORAK<span>.</span></a>
     <p>Oyun, araç, eğitim ve bilim uygulamalarından oluşan açık bir koleksiyon. 40'tan fazla uygulama.</p>
     <p class="cats"><a href="https://alorak.com" target="_blank" rel="noopener noreferrer">alorak.com</a></p>
     <div class="iletisim">
