@@ -48,20 +48,20 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
 .koyu .tema .gunes{display:none}.koyu .tema .ay{display:block}
 
 /* Layout */
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:320px minmax(0,1fr);gap:32px}
-aside{padding:32px 0}
-.side{position:sticky;top:96px;background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:26px;box-shadow:var(--shadow)}
-main{padding:32px 0 48px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:320px minmax(0,1fr);gap:24px}
+aside{padding:20px 0}
+.side{position:sticky;top:84px;background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+main{padding:20px 0 20px}
 
-h2{font-size:20px;line-height:1.25;margin:0 0 16px;letter-spacing:-.01em}
+h2{font-size:20px;line-height:1.25;margin:0 0 12px;letter-spacing:-.01em}
 aside h2{font-size:13px;color:var(--chipink);font-weight:700;margin:0 0 10px;text-transform:none}
 aside h2+p{margin-top:0}
 .alorak{display:inline-block;margin:0 0 10px;font:800 26px/1 Arial,Helvetica,sans-serif;letter-spacing:-.065em;color:var(--navy);text-decoration:none}
 .alorak span{color:var(--red)}
 .alorak:hover{text-decoration:none;color:var(--navy);opacity:.8}
 .cats{font-size:15px;margin:0}
-.iletisim{margin-top:26px}
-.iletisim+.iletisim{margin-top:20px}
+.iletisim{margin-top:20px}
+.iletisim+.iletisim{margin-top:14px}
 .cizgi{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:13px;font-weight:600;color:var(--mute)}
 .cizgi::before,.cizgi::after{content:"";flex:1;border-top:1px solid var(--rule)}
 .ikonlar{display:flex;justify-content:center;gap:10px}
@@ -69,34 +69,34 @@ aside h2+p{margin-top:0}
 .ikonlar a:hover{background:var(--acc);color:var(--card);transform:translateY(-2px)}
 .ikonlar svg{width:20px;height:20px}
 aside p{margin:0 0 12px;font-size:15.5px}
-aside hr{border:0;border-top:1px solid var(--rule);margin:22px 0}
+aside hr{border:0;border-top:1px solid var(--rule);margin:18px 0}
 
 ul{list-style:none;margin:0;padding:0}
-li{padding:11px 0;border-top:1px solid var(--rule)}
+li{padding:8px 0;border-top:1px solid var(--rule)}
 li:first-child{border-top:0;padding-top:0}
 li b{font-weight:600}
 li span{display:block;color:var(--mute);font-size:15px}
 
-section{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:var(--shadow)}
-h3{display:inline-block;font-size:12.5px;font-weight:700;color:var(--chipink);background:var(--chip);padding:3px 10px;border-radius:999px;margin:24px 0 12px}
+section{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:22px 24px;margin-bottom:16px;box-shadow:var(--shadow)}
+h3{display:inline-block;font-size:12.5px;font-weight:700;color:var(--chipink);background:var(--chip);padding:3px 10px;border-radius:999px;margin:18px 0 8px}
 h3:first-of-type{margin-top:0}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
-.grid li{border-top:1px solid var(--rule);padding:10px 0}
+.grid li{border-top:1px solid var(--rule);padding:8px 0}
 .grid li:nth-child(-n+2){border-top:0;padding-top:0}
 .meta{float:right;color:var(--mute);background:var(--bg);border:1px solid var(--rule);font-size:13px;font-weight:600;padding:1px 9px;border-radius:999px;margin-left:12px}
-.tum{display:inline-block;margin-top:18px;font-weight:600}
-blockquote{margin:0;color:var(--mute);font-style:italic;font-size:17px;padding-left:16px;border-left:3px solid var(--hl)}
-blockquote cite{display:block;font-style:normal;font-size:14px;margin-top:6px}
-footer{color:var(--mute);font-size:14px}
-footer{border-top:1px solid var(--rule);margin-top:16px}
-footer div{max-width:1180px;margin:0 auto;padding:28px 24px 36px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px 32px;flex-wrap:wrap}
+.tum{display:inline-block;margin-top:12px;font-weight:600}
+blockquote{margin:0;color:var(--mute);font-style:italic;font-size:14px;line-height:1.5;padding-left:12px;border-left:3px solid var(--hl)}
+blockquote cite{display:block;font-style:normal;font-size:12.5px;margin-top:2px}
+footer{color:var(--mute);font-size:13px}
+footer{border-top:1px solid var(--rule);margin-top:4px}
+footer div{max-width:1180px;margin:0 auto;padding:14px 24px 18px;display:flex;flex-direction:column;gap:8px}
 footer p{margin:0}
 
 @media(max-width:900px){
   .wrap{grid-template-columns:minmax(0,1fr);gap:0}
-  aside{padding:20px 0 0}
+  aside{padding:16px 0 0}
   .side{position:static}
-  main{padding-top:20px}
+  main{padding-top:16px}
 }
 @media(max-width:600px){
   .top{position:static}
@@ -104,7 +104,7 @@ footer p{margin:0}
   .tema{margin-left:auto}
   .links{order:3;width:100%;margin:0 -4px}
   .wrap{padding:0 12px}
-  .side,section{padding:20px;border-radius:16px}
+  .side,section{padding:18px;border-radius:16px}
   .grid{grid-template-columns:minmax(0,1fr)}
   .grid li:nth-child(2){border-top:1px solid var(--rule);padding-top:10px}
   .meta{float:none;display:inline-block;margin:0 0 4px}
@@ -215,8 +215,8 @@ footer p{margin:0}
 </div>
 
 <footer><div>
-  <blockquote>Bütün mükemmel şeyler nadirdir ve bir o kadar da zor bulunur.<cite>Spinoza, Ethica</cite></blockquote>
   <p>© 2026 Ali Orhun Akkirman · ali.orhun.net</p>
+  <blockquote>Bütün mükemmel şeyler nadirdir ve bir o kadar da zor bulunur.<cite>Spinoza, Ethica</cite></blockquote>
 </div></footer>
 
 <script>
